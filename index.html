@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frame Sequence</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-backdrop" aria-hidden="true"></div>
+    <header class="site-nav" role="banner">
+      <div class="site-nav-inner">
+        <a class="site-brand" href="#top">PSYCHÉ</a>
+        <nav class="site-nav-links" aria-label="Primary">
+          <a href="#top">Sequence</a>
+          <a href="#design-insights">Insights</a>
+          <a href="#design-process">Process</a>
+          <a href="#design-growth">Growth</a>
+          <a href="#design-contact">Contact</a>
+        </nav>
+        <a class="site-nav-cta" href="#design-process">Explore</a>
+      </div>
+    </header>
+
+    <main class="page-shell" id="top">
+      <section class="sequence-stage" aria-label="Scroll controlled frame animation">
+        <div class="sticky-frame">
+          <canvas id="sequence-canvas" aria-hidden="true"></canvas>
+        </div>
+      </section>
+
+      <section class="design-stage" aria-label="Provided design">
+        <div class="design-shell">
+          <header class="design-hero reveal">
+            <div class="design-hero-media">
+              <div class="design-hero-glow"></div>
+              <img
+                class="design-hero-brain"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqyPHni60DLDVnSt3z17f4b9BTT3Je4wYsehySbSj_33eW7meDTHPx_uBenA7cY781iNqQKg7uBMhOHi6b870zi4roB2DcbUZ-bF0KYezIBM5MNuwFqefToRYBKz9aI0PURfCHPR8qonhRZy9E5TkHKZonuJ2V6Bq8kzpUf2HgWf-OOgDmye3ECdA0JDEc_Pz3ZQ9O52iGqmnVILezFO_BGKBSXe_A-VZr4HX0SiXome1qhH3spvZWx1iTQ_DGlptzI_UgBvaGmMnR"
+                alt="Glowing neural brain illustration from the provided design"
+              />
+            </div>
+            <div class="design-hero-copy">
+              <p class="eyebrow">PSYCHÉ</p>
+              <h2>Healing Begins <span>Within</span></h2>
+              <p>
+                Understanding the mind through clinical psychology, cutting-edge
+                neuroscience, and dedicated personal growth.
+              </p>
+              <a class="design-button" href="#design-process">Start the Journey</a>
+            </div>
+          </header>
+
+          <section class="design-section reveal" id="design-insights">
+            <div class="design-section-copy">
+              <p class="section-kicker">01 / FOUNDATION</p>
+              <h3>The Anatomy of Internal Stress</h3>
+              <p>
+                Stress is a physiological architecture that shapes how we
+                perceive reality. In a state of high alert, the mind builds
+                defenses that become barriers to peace.
+              </p>
+              <ul class="design-list">
+                <li>Cortisol Dysregulation</li>
+                <li>Limbic System Overdrive</li>
+              </ul>
+            </div>
+            <div class="design-visual glass-card design-visual-panel">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2iUtOxJJNUm1qBc9JvBsJNMtSyL6KBmT_wpCqg7tORrrnd4AcRBV1wRNzvCbosxC_x8I8E74yTmN75lz0yeBplBREWaXoctuiq6tPv72fFLrObwZ2belpKTqGpXnmJr6t8Q7mXIU_Hehib0Piv-SrwfzAGZZrbPwCNara1b8wcOAdSJY2dbTfbsVLMSAAHlMG9qJ90Q1tJrfkbpPT8a7xPghzgri-NXFvW7cuP-TpSMWPuuDN32b75-joVCjRQrJCbGz0GKuwAa__"
+                alt="Dark architectural light beam from the provided design"
+              />
+            </div>
+          </section>
+
+          <section class="design-section design-process reveal" id="design-process">
+            <div class="section-center">
+              <p class="section-kicker center">THE HEALING PROCESS</p>
+              <h3>Structured change, one phase at a time.</h3>
+              <p>
+                A clinical approach to emotional recovery through awareness,
+                regulation, and integration.
+              </p>
+            </div>
+            <div class="process-grid">
+              <article class="glass-card process-card">
+                <span class="card-icon">◌</span>
+                <h4>Awareness</h4>
+                <p>Naming the internal states that go unobserved.</p>
+                <span class="card-tag">PHASE 01</span>
+              </article>
+              <article class="glass-card process-card">
+                <span class="card-icon">◌</span>
+                <h4>Regulation</h4>
+                <p>Returning the body to a baseline state of safety.</p>
+                <span class="card-tag">PHASE 02</span>
+              </article>
+              <article class="glass-card process-card">
+                <span class="card-icon">◌</span>
+                <h4>Integration</h4>
+                <p>Synthesizing history into a new, empowered narrative.</p>
+                <span class="card-tag">PHASE 03</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="design-section growth-grid reveal" id="design-growth">
+            <div class="growth-visual glass-card">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwRPSCtldl2FR_ke9zGZwSXdG1eNRQVS-rvO6YLMZJqyEqKu0mUEzxzj5QrvxuJpXzwDAPwJhfMijSzPSouoKEYGQuip1irKSgdhm6mXBJT2xE96mA6D5BjUVfiRgGXuCwn7mx9pO7HO3KIciH2DceGd_AbrZgBZgnJYom_w9Fk6k8dmxUx_BlpHLcpNKviTH9wHjSd_U8u-T8CLpNVsh3oZOmLi9H2TNG-oNi5zONIWTUQFp5xu3vST-HzVgpA_JR2PP-zwswgU6o"
+                alt="Emerald neural network image from the provided design"
+              />
+            </div>
+            <div class="growth-copy">
+              <p class="section-kicker">NEUROPLASTICITY</p>
+              <h3>Malleable Intelligence</h3>
+              <p>
+                Through repetitive intention and clinical intervention, new
+                neural pathways can form even after chronic stress.
+              </p>
+              <div class="stats-row">
+                <div><strong>90%</strong><span>Stress reversal rate</span></div>
+                <div><strong>40ms</strong><span>Synaptic speed gain</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="design-section reveal">
+            <div class="section-center narrow">
+              <p class="section-kicker">KNOWLEDGE BASE</p>
+              <h3>Insights into the Unconscious</h3>
+            </div>
+            <div class="article-grid">
+              <article class="glass-card article-card">
+                <img
+                  class="article-thumb"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6VxxyYeik3DESzbJELz19OWnRNUY3Cv5SVK0eZh8FrpehxENzWSERX-pABDqKlXgotBSB7S4xxbNkpTjXo5qJGQwXCphgQEVuD3_U_LpZ7Y76h70aBBpO063c1m_-4Ezkb_V6gJAJsHwgUS6EkbaFipYJ8OOxWqM6toNeRitUg7gt3UrwLyNIoZeq02cGUV4gS9nYe24yRFHg4mnZVPh8iiLIaon1o_bl2xrTgaxkptpHvCR2xFcszmAojDnrllHy08rnonMpuxeG"
+                  alt="Quiet morning library scene from the provided design"
+                />
+                <h4>The Cortisol Loop</h4>
+                <p>How morning routines affect your stress response.</p>
+              </article>
+              <article class="glass-card article-card">
+                <img
+                  class="article-thumb"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaeekXiptrj4tCpHiOjLmNXvDf6_ITLvIMImFmngFjdSPMRujKghI0x3tsbJRHyiDGw8jdUDiPaq0FQmbQw-3VMOmX-DKOykhQj4eSXnJJskVpZbrkmA1J01XsRGF9Mh2KuPvn_kUJ8Q7CFbVX72R4MZWQKjEniFM1ryWx5UqI0wOCnQBUhyCQEmZcAjlFSTJ5qXC5njHDbBbwR17YrRNLvvJun3NPAU_938C1jMv3RBeP3hnyx2-SNyUxqRofd6c_8gl3JA0tQTkB"
+                  alt="Calm ripples scene from the provided design"
+                />
+                <h4>Vagus Nerve Techniques</h4>
+                <p>Physical hacks to reach a calmer state within minutes.</p>
+              </article>
+              <article class="glass-card article-card">
+                <img
+                  class="article-thumb"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9W02gPC4xC4429_F1rzteZCfK2cjZE0ScNgKS1ccfGptRSQKfz9M2x5A5TEZY73QR79lUvskzlRnA-JIN3LTELXY5YFRb_0se1Pc9tNLFY3_3vaebXyF4mgF0vafxyh3UNv__RwV4udIrID81BKpRqoKRZuwM2BdWOY2pVP4-EcSCAr_i0ObgKW2QyEma3Zc5_HiTyfWVXwWXP_DYkVqup7YqvNyjGEGB5yXkkwJa2gxWlxc3QRigoueMt_s6QNYLQlxYfiLuTWGL"
+                  alt="Hourglass scene from the provided design"
+                />
+                <h4>The Science of Patience</h4>
+                <p>Why long-term outcomes depend on radical self-acceptance.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="design-cta reveal" id="design-contact">
+            <div class="glass-card cta-card">
+              <h3>Ready to Reclaim Your Equilibrium?</h3>
+              <p>
+                Join a community committed to understanding the internal
+                landscape through science and empathy.
+              </p>
+              <div class="cta-actions">
+                <a class="design-button" href="#top">Begin Assessment</a>
+                <a class="ghost-button" href="#top">Contact Clinical Team</a>
+              </div>
+            </div>
+          </section>
+
+          <footer class="design-footer">
+            <span>PSYCHÉ</span>
+            <div class="design-footer-links">
+              <a href="#design-insights">Insights</a>
+              <a href="#design-process">Process</a>
+              <a href="#design-growth">Growth</a>
+            </div>
+            <span>© 2026 PSYCHÉ NEUROSCIENCE. ALL RIGHTS RESERVED.</span>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

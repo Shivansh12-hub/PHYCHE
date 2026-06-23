@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PSYCHÉ — Neuroscience &amp; Personal Growth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Inter:wght@400;500&amp;family=Geist:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#2a1700",
+                    "primary": "#c9c6c5",
+                    "secondary-fixed-dim": "#4edea3",
+                    "on-background": "#e2e2e2",
+                    "tertiary-container": "#130800",
+                    "background": "#121414",
+                    "secondary": "#4edea3",
+                    "surface-tint": "#c9c6c5",
+                    "outline-variant": "#444748",
+                    "error": "#ffb4ab",
+                    "error-container": "#93000a",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-primary": "#313030",
+                    "surface-container": "#1e2020",
+                    "on-tertiary": "#472a00",
+                    "surface-container-highest": "#333535",
+                    "on-secondary-fixed-variant": "#005236",
+                    "on-error-container": "#ffdad6",
+                    "inverse-primary": "#5f5e5e",
+                    "surface-variant": "#333535",
+                    "surface-dim": "#121414",
+                    "surface-container-low": "#1a1c1c",
+                    "surface": "#121414",
+                    "secondary-fixed": "#6ffbbe",
+                    "tertiary": "#ffb95f",
+                    "surface-bright": "#37393a",
+                    "surface-container-high": "#282a2b",
+                    "outline": "#8e9192",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "inverse-surface": "#e2e2e2",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-primary-container": "#7b7979",
+                    "surface-container-lowest": "#0c0f0f",
+                    "on-tertiary-container": "#aa6c00",
+                    "on-secondary-container": "#00311f",
+                    "on-surface": "#e2e2e2",
+                    "secondary-container": "#00a572",
+                    "on-secondary": "#003824",
+                    "inverse-on-surface": "#2f3131",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "primary-container": "#0a0a0a",
+                    "on-error": "#690005",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "on-surface-variant": "#c4c7c7",
+                    "on-secondary-fixed": "#002113",
+                    "tertiary-fixed": "#ffddb8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "stack-lg": "48px",
+                    "stack-sm": "8px",
+                    "gutter": "32px",
+                    "section-gap": "160px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Geist"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "headline-md": ["36px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["44px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0a0a0a;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .neural-glow-emerald {
+            background: radial-gradient(circle at center, rgba(78, 222, 163, 0.08) 0%, transparent 70%);
+        }
+
+        .neural-glow-gold {
+            background: radial-gradient(circle at center, rgba(255, 185, 95, 0.05) 0%, transparent 70%);
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-img-mask {
+            mask-image: radial-gradient(circle, black 40%, transparent 90%);
+        }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-secondary selection:text-on-secondary">
+<!-- Global Shader Background -->
+<div class="fixed inset-0 z-0 pointer-events-none opacity-40">
+<!-- STITCH_SHADER_START:ANIMATION_2 class="w-full h-full" -->
+<div class="w-full h-full" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_2" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_2');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+varying vec2 v_texCoord;
+
+void main() {
+    vec2 uv = v_texCoord;
+    vec3 color = vec3(0.04, 0.04, 0.04); // Deep charcoal base
+    
+    // Neural pulse effect
+    float pulse = sin(uv.x * 10.0 + u_time * 0.5) * cos(uv.y * 10.0 + u_time * 0.5);
+    vec3 emerald = vec3(0.06, 0.72, 0.5); // Emerald accent
+    
+    color += emerald * pulse * 0.1;
+    
+    // Vignette
+    float vignette = 1.0 - length(uv - 0.5) * 1.5;
+    color *= vignette;
+    
+    gl_FragColor = vec4(color, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_2 -->
+</div>
+<!-- Navigation (TopNavBar Component) -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-transparent backdrop-blur-xl">
+<div class="flex justify-between items-center px-gutter py-stack-sm max-w-container-max mx-auto duration-500 ease-in-out">
+<div class="font-headline-md text-headline-md tracking-tighter text-on-surface">PSYCHÉ</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="#insights">Insights</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="#process">Process</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="#growth">Growth</a>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-full font-label-caps text-label-caps hover:opacity-80 transition-opacity">
+                Explore
+            </button>
+</div>
+</nav>
+<main class="relative z-10">
+<!-- 1. Hero Section -->
+<section class="h-screen flex flex-col items-center justify-center text-center px-gutter relative overflow-hidden">
+<div class="absolute inset-0 neural-glow-emerald pointer-events-none"></div>
+<div class="relative z-20 max-w-4xl mx-auto flex flex-col items-center">
+<div class="w-72 h-72 md:w-96 md:h-96 mb-12 hero-img-mask relative">
+<img class="w-full h-full object-cover" data-alt="A highly detailed and conceptual cinematic 3D rendering of a human brain composed of glowing emerald and gold filaments. The neural connections look like delicate fiber optic cables pulsating with soft light against a deep charcoal background. The atmosphere is clinical yet ethereal, symbolizing healing and neuroplasticity with a high-luxury aesthetic of soft shadows and premium textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqyPHni60DLDVnSt3z17f4b9BTT3Je4wYsehySbSj_33eW7meDTHPx_uBenA7cY781iNqQKg7uBMhOHi6b870zi4roB2DcbUZ-bF0KYezIBM5MNuwFqefToRYBKz9aI0PURfCHPR8qonhRZy9E5TkHKZonuJ2V6Bq8kzpUf2HgWf-OOgDmye3ECdA0JDEc_Pz3ZQ9O52iGqmnVILezFO_BGKBSXe_A-VZr4HX0SiXome1qhH3spvZWx1iTQ_DGlptzI_UgBvaGmMnR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">
+                    Healing Begins <br/> <span class="text-secondary italic">Within</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-10">
+                    Understanding the mind through a sophisticated lens of clinical psychology, cutting-edge neuroscience, and dedicated personal growth.
+                </p>
+<div class="flex flex-col md:flex-row gap-6">
+<a class="bg-secondary text-on-secondary px-10 py-5 rounded-full font-label-caps text-label-caps hover:scale-105 transition-transform" href="#process">
+                        Start the Journey
+                    </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+<span class="material-symbols-outlined text-3xl">expand_more</span>
+</div>
+</section>
+<!-- 2. Understanding Stress -->
+<section class="py-section-gap px-gutter max-w-container-max mx-auto" id="insights">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 fade-up js-reveal">
+<span class="text-secondary font-label-caps text-label-caps mb-4 block">01 / FOUNDATION</span>
+<h2 class="font-headline-md text-headline-md mb-8 text-on-surface">The Anatomy of <br/>Internal Stress</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Stress is not merely an emotion; it is a physiological architecture that shapes how we perceive reality. When our nervous system stays in a state of high alert, the mind begins to build defenses that eventually become barriers to our own peace.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 py-3 border-b border-white/5">
+<span class="material-symbols-outlined text-secondary">flare</span>
+<span class="font-body-md text-body-md">Cortisol Dysregulation</span>
+</div>
+<div class="flex items-center gap-4 py-3 border-b border-white/5">
+<span class="material-symbols-outlined text-secondary">waves</span>
+<span class="font-body-md text-body-md">Limbic System Overdrive</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 md:col-start-8 js-reveal fade-up" style="transition-delay: 200ms;">
+<div class="glass p-1 rounded-2xl overflow-hidden shadow-2xl">
+<div class="bg-cover bg-center w-full aspect-[4/5] rounded-xl grayscale hover:grayscale-0 transition-all duration-1000" data-alt="A minimalist architectural photograph of a dark, abstract stone structure with deep shadows and a single beam of soft golden light piercing through the center. The mood is introspective and quiet, symbolizing the finding of peace within a complex mind. Deep blacks and emerald highlights create a premium neuroscience aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD2iUtOxJJNUm1qBc9JvBsJNMtSyL6KBmT_wpCqg7tORrrnd4AcRBV1wRNzvCbosxC_x8I8E74yTmN75lz0yeBplBREWaXoctuiq6tPv72fFLrObwZ2belpKTqGpXnmJr6t8Q7mXIU_Hehib0Piv-SrwfzAGZZrbPwCNara1b8wcOAdSJY2dbTfbsVLMSAAHlMG9qJ90Q1tJrfkbpPT8a7xPghzgri-NXFvW7cuP-TpSMWPuuDN32b75-joVCjRQrJCbGz0GKuwAa__')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. The Healing Process (Glassmorphism Bento Grid) -->
+<section class="py-section-gap px-gutter relative overflow-hidden" id="process">
+<div class="absolute right-0 top-1/4 w-[500px] h-[500px] neural-glow-gold pointer-events-none"></div>
+<div class="max-w-container-max mx-auto text-center mb-24 js-reveal fade-up">
+<h2 class="font-headline-md text-headline-md mb-4">The Healing Process</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A clinical approach to emotional recovery through structured cognitive and somatic therapy.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-container-max mx-auto">
+<div class="glass p-10 rounded-[40px] js-reveal fade-up flex flex-col justify-between min-h-[400px]">
+<div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">psychology_alt</span>
+<h3 class="font-headline-md text-headline-md text-2xl mb-4">Awareness</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Naming the internal states that go unobserved. We move from unconscious reaction to conscious observation.</p>
+</div>
+<div class="pt-6 border-t border-white/10 mt-6">
+<span class="font-label-caps text-label-caps text-secondary">PHASE 01</span>
+</div>
+</div>
+<div class="glass p-10 rounded-[40px] js-reveal fade-up flex flex-col justify-between min-h-[400px]" style="transition-delay: 200ms;">
+<div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">self_care</span>
+<h3 class="font-headline-md text-headline-md text-2xl mb-4">Regulation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Harnessing the parasympathetic nervous system to return the body to its baseline state of safety and trust.</p>
+</div>
+<div class="pt-6 border-t border-white/10 mt-6">
+<span class="font-label-caps text-label-caps text-secondary">PHASE 02</span>
+</div>
+</div>
+<div class="glass p-10 rounded-[40px] js-reveal fade-up flex flex-col justify-between min-h-[400px]" style="transition-delay: 400ms;">
+<div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">auto_awesome</span>
+<h3 class="font-headline-md text-headline-md text-2xl mb-4">Integration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Synthesizing trauma and history into a new, empowered narrative of strength and neuro-resilience.</p>
+</div>
+<div class="pt-6 border-t border-white/10 mt-6">
+<span class="font-label-caps text-label-caps text-secondary">PHASE 03</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Neuroscience of Growth -->
+<section class="py-section-gap bg-surface-container-low/30 relative" id="growth">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1 js-reveal fade-up">
+<div class="relative group">
+<div class="absolute -inset-4 bg-secondary/20 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000"></div>
+<div class="relative z-10 w-full aspect-square rounded-3xl bg-cover bg-center" data-alt="A highly detailed close-up of translucent, bio-luminescent neural networks glowing with emerald green and subtle gold sparks in a dark, infinite void. The composition feels like deep-sea organisms or a cosmic nebula, symbolizing brain plasticity. The lighting is sophisticated and moody, perfectly aligned with a premium digital art aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwRPSCtldl2FR_ke9zGZwSXdG1eNRQVS-rvO6YLMZJqyEqKu0mUEzxzj5QrvxuJpXzwDAPwJhfMijSzPSouoKEYGQuip1irKSgdhm6mXBJT2xE96mA6D5BjUVfiRgGXuCwn7mx9pO7HO3KIciH2DceGd_AbrZgBZgnJYom_w9Fk6k8dmxUx_BlpHLcpNKviTH9wHjSd_U8u-T8CLpNVsh3oZOmLi9H2TNG-oNi5zONIWTUQFp5xu3vST-HzVgpA_JR2PP-zwswgU6o')"></div>
+</div>
+</div>
+<div class="order-1 lg:order-2 js-reveal fade-up" style="transition-delay: 200ms;">
+<h2 class="font-display-lg-mobile text-display-lg-mobile mb-8 leading-tight">Malleable <br/><span class="text-secondary">Intelligence</span></h2>
+<p class="font-body-lg text-body-lg mb-10 text-on-surface-variant">
+                        Neuroplasticity proves that the adult brain is not fixed. Through repetitive intention and clinical intervention, we can rewire neural pathways that have been hardened by chronic stress.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<div class="text-4xl font-headline-md text-secondary mb-2">90%</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">STRESS REVERSAL RATE</p>
+</div>
+<div>
+<div class="text-4xl font-headline-md text-secondary mb-2">40ms</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">SYNAPTIC SPEED GAIN</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Resources & Insights (Articles) -->
+<section class="py-section-gap px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 js-reveal fade-up">
+<div>
+<span class="text-secondary font-label-caps text-label-caps mb-4 block">KNOWLEDGE BASE</span>
+<h2 class="font-headline-md text-headline-md">Insights into the Unconscious</h2>
+</div>
+<a class="font-label-caps text-label-caps text-secondary flex items-center gap-2 group mb-2" href="#">
+                    View All Resources 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Article 1 -->
+<article class="group js-reveal fade-up">
+<div class="overflow-hidden rounded-2xl mb-6 aspect-video relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="An artistic representation of a quiet morning library with soft light hitting a single open journal. The mood is calm and scholarly, representing introspection. Deep charcoal tones and soft emerald glows create a premium neuroscience feel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6VxxyYeik3DESzbJELz19OWnRNUY3Cv5SVK0eZh8FrpehxENzWSERX-pABDqKlXgotBSB7S4xxbNkpTjXo5qJGQwXCphgQEVuD3_U_LpZ7Y76h70aBBpO063c1m_-4Ezkb_V6gJAJsHwgUS6EkbaFipYJ8OOxWqM6toNeRitUg7gt3UrwLyNIoZeq02cGUV4gS9nYe24yRFHg4mnZVPh8iiLIaon1o_bl2xrTgaxkptpHvCR2xFcszmAojDnrllHy08rnonMpuxeG')"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-black/60 backdrop-blur-md px-3 py-1 rounded-full font-label-caps text-[10px] text-secondary">NEUROLOGY</span>
+</div>
+</div>
+<h3 class="font-headline-md text-xl mb-3 group-hover:text-secondary transition-colors">The Cortisol Loop: Breaking the Cycle</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">How morning routines affect your stress response for the next 12 hours.</p>
+</article>
+<!-- Article 2 -->
+<article class="group js-reveal fade-up" style="transition-delay: 100ms;">
+<div class="overflow-hidden rounded-2xl mb-6 aspect-video relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A dark, minimal abstract image of calm water ripples with a single golden reflection in the center. Symbols of emotional regulation and mental clarity. High-end luxury photography style with emerald accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAaeekXiptrj4tCpHiOjLmNXvDf6_ITLvIMImFmngFjdSPMRujKghI0x3tsbJRHyiDGw8jdUDiPaq0FQmbQw-3VMOmX-DKOykhQj4eSXnJJskVpZbrkmA1J01XsRGF9Mh2KuPvn_kUJ8Q7CFbVX72R4MZWQKjEniFM1ryWx5UqI0wOCnQBUhyCQEmZcAjlFSTJ5qXC5njHDbBbwR17YrRNLvvJun3NPAU_938C1jMv3RBeP3hnyx2-SNyUxqRofd6c_8gl3JA0tQTkB')"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-black/60 backdrop-blur-md px-3 py-1 rounded-full font-label-caps text-[10px] text-secondary">EMOTIONAL INT</span>
+</div>
+</div>
+<h3 class="font-headline-md text-xl mb-3 group-hover:text-secondary transition-colors">Vagus Nerve Stimulation Techniques</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Physical hacks to trick your brain into a state of total calm within minutes.</p>
+</article>
+<!-- Article 3 -->
+<article class="group js-reveal fade-up" style="transition-delay: 200ms;">
+<div class="overflow-hidden rounded-2xl mb-6 aspect-video relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A macro photograph of an hourglass with black sand falling slowly, surrounded by a faint emerald glow. Symbolizing time-based healing and patience. Modern, dark, clinical aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9W02gPC4xC4429_F1rzteZCfK2cjZE0ScNgKS1ccfGptRSQKfz9M2x5A5TEZY73QR79lUvskzlRnA-JIN3LTELXY5YFRb_0se1Pc9tNLFY3_3vaebXyF4mgF0vafxyh3UNv__RwV4udIrID81BKpRqoKRZuwM2BdWOY2pVP4-EcSCAr_i0ObgKW2QyEma3Zc5_HiTyfWVXwWXP_DYkVqup7YqvNyjGEGB5yXkkwJa2gxWlxc3QRigoueMt_s6QNYLQlxYfiLuTWGL')"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-black/60 backdrop-blur-md px-3 py-1 rounded-full font-label-caps text-[10px] text-secondary">PSYCHOLOGY</span>
+</div>
+</div>
+<h3 class="font-headline-md text-xl mb-3 group-hover:text-secondary transition-colors">The Science of Patience in Healing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Why long-term clinical outcomes depend on radical self-acceptance.</p>
+</article>
+</div>
+</section>
+<!-- 6. Final Section (CTA) -->
+<section class="py-section-gap px-gutter relative">
+<div class="max-w-4xl mx-auto glass p-12 md:p-24 rounded-[60px] text-center relative overflow-hidden js-reveal fade-up">
+<div class="absolute inset-0 neural-glow-emerald opacity-50"></div>
+<div class="relative z-10">
+<h2 class="font-display-lg-mobile md:font-headline-md text-display-lg-mobile md:text-headline-md mb-8">Ready to Reclaim <br/>Your Equilibrium?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-xl mx-auto">Join a community of individuals committed to understanding their internal landscape through science and empathy.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-secondary text-on-secondary px-12 py-5 rounded-full font-label-caps text-label-caps hover:shadow-[0_0_30px_rgba(78,222,163,0.3)] transition-all">
+                            Begin Assessment
+                        </button>
+<button class="border border-white/20 hover:bg-white/5 text-on-surface px-12 py-5 rounded-full font-label-caps text-label-caps transition-all">
+                            Contact Clinical Team
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-lowest w-full py-stack-md border-t border-white/5 relative z-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter gap-stack-sm max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary tracking-tighter">PSYCHÉ</div>
+<div class="flex gap-8 my-6 md:my-0">
+<a class="font-label-caps text-label-caps text-outline hover:text-secondary transition-colors" href="#">Privacy</a>
+<a class="font-label-caps text-label-caps text-outline hover:text-secondary transition-colors" href="#">Terms</a>
+<a class="font-label-caps text-label-caps text-outline hover:text-secondary transition-colors" href="#">Contact</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">
+                © 2024 PSYCHÉ NEUROSCIENCE. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+<script>
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.js-reveal').forEach(el => observer.observe(el));
+
+        // Smooth navbar appearance
+        let lastScroll = 0;
+        const nav = document.querySelector('nav');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll <= 0) {
+                nav.classList.remove('bg-background/80');
+                return;
+            }
+            
+            if (currentScroll > lastScroll) {
+                // Down
+                nav.style.transform = 'translateY(-100%)';
+            } else {
+                // Up
+                nav.style.transform = 'translateY(0)';
+                nav.classList.add('bg-background/80');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>
